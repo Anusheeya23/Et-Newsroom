@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1774588125504,
+      "tag": "0000_closed_sandman",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1774588325935,
+      "tag": "0001_reflective_morbius",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1774588609543,
+      "tag": "0002_deep_overlord",
+      "breakpoints": true
+    }
+  ]
+}
